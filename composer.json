@@ -1,0 +1,56 @@
+{
+    "name": "quinhone/cielo-api-3.0-php",
+    "description": "SDK para integração com a API E-commerce 3.0 da Cielo — Atualizado para PHP 8.2+ e Laravel 12",
+    "license": "MIT",
+    "type": "library",
+    "keywords": [
+        "cielo",
+        "ecommerce",
+        "payment",
+        "pix",
+        "credit-card",
+        "debit-card",
+        "boleto",
+        "qrcode",
+        "laravel"
+    ],
+    "homepage": "https://github.com/quinhone/API-3.0-PHP",
+    "autoload": {
+        "psr-4": {
+            "Cielo\\API30\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Cielo\\API30\\Tests\\": "tests/"
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.0",
+        "psr/log": "^2.0|^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0|^11.0",
+        "orchestra/testbench": "^9.0|^10.0"
+    },
+    "suggest": {
+        "monolog/monolog": "Permite logging avançado do fluxo de requisições"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Cielo\\API30\\Laravel\\CieloServiceProvider"
+            ],
+            "aliases": {
+                "Cielo": "Cielo\\API30\\Laravel\\Facades\\Cielo"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
