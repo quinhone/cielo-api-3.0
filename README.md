@@ -32,7 +32,7 @@ SDK atualizado para integração com a **API E-commerce 3.0 da Cielo**.
 ## Instalação
 
 ```bash
-composer require f5sistemas/cielo-api-3.0-php
+composer require quinhone/cielo-api-3.0-php
 ```
 
 ### Laravel (auto-discovery)
